@@ -13,7 +13,6 @@ docker
 docker-buildx
 docker-compose
 lazydocker
-lazygit
 github-cli
 mise
 nvim

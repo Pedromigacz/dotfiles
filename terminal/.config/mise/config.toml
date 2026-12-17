@@ -1,0 +1,9 @@
+[tools]
+aws-cli = { version = "latest", symlink_bins = "true" }
+bun = "1.3.11"
+deno = "latest"
+hledger = "latest"
+lazygit = "latest"
+python = "3.12"
+
+[settings.upgrade]
